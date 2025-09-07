@@ -1,0 +1,13 @@
+{
+        "name": "chemistry-basics",
+        "version": "0.1.0",
+        "title": "Chemistry Basics",
+        "author": "allisonlastname",
+        "factorio_version": "2.0",
+        "dependencies": [
+                "base >= 2.0",
+                "space-age >= 2.0",
+                "Flare Stack >= 3.0.6"
+        ],
+        "description": "Adds various chemicals and chemical processes for other mods to work with."
+}

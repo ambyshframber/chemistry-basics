@@ -1,0 +1,50 @@
+intermediates:
+        oxygen
+        nitrogen
+        
+        hydrogen
+
+        nitrogen dioxide
+        nitric acid
+
+        ammonia (if no spage)
+
+
+recipes:
+        air distillation
+                refinery
+                -> nitrogen + oxygen + trace amounts of water
+
+        grey hydrogen
+                chem plant
+                petgas + steam -> hydrogen
+
+        ammonia
+                chem plant
+                nitrogen + hydrogen + iron = ammonia + less iron
+
+        nitrogen dioxide
+                chem plant
+                ammonia + oxygen = nitrogen dioxide + steam
+
+        nitric acid
+                chem plant
+                nitrogen dioxide + water = nitric acid
+
+        RFNA
+                refinery
+                nitric acid + sulfuric acid = RFNA + less sulfuric + nitrogen dioxide
+
+
+        PUREX
+                centriguge
+                spent fuel + nitric acid = depleted uranium
+
+
+        oxygen rocket fuel
+                chem plant
+                oxygen + light oil + solid fuel = rocket fuel
+
+        nitric acid rocket fuel
+                chem plant
+                RFNA + light oil + solid fuel = more rocket fuel
